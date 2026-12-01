@@ -1,76 +1,242 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:07111f,100:00e5ff&height=190&section=header&text=MATEUS%20VINICIUS&fontSize=38&fontColor=00e5ff&fontAlignY=38&desc=ESTUDANTE%20DE%20ADS%20%7C%20TECNOLOGIA%20%7C%20DESENVOLVIMENTO&descAlignY=60&descSize=13&descColor=9befff" alt="Cabeçalho do perfil de Mateus Vinícius"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:07111f,100:00e5ff&height=220&section=header&text=SYSTEM%20ONLINE&fontSize=48&fontColor=00e5ff&animation=fadeIn&fontAlignY=35&desc=Software%20Development%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Cybersecurity&descAlignY=58&descSize=15&descColor=9befff"/>
 
-<h2>Olá! Seja bem-vindo ao meu GitHub 👋</h2>
+<br>
 
-<p>
-  <a href="https://www.linkedin.com/in/mateus-vinicius-626b3227b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:mateusvinicius.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=INITIALIZING+DEVELOPER+SYSTEM...;ACCESS+GRANTED+%7C+WELCOME%2C+VISITOR;SOFTWARE+%7C+FULL+STACK+%7C+CYBERSECURITY;LEARNING+TODAY.+BUILDING+TOMORROW.;SYSTEM+STATUS%3A+ONLINE+%E2%9C%93" alt="Typing Animation"/>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=MateusVdev&label=PROFILE%20ACCESS&color=00e5ff&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
 ---
 
-## Sobre mim
+## `> SYSTEM.IDENTITY`
 
-Sou Mateus Vinícius, ingressante em Análise e Desenvolvimento de Sistemas e estou construindo minha base em tecnologia e desenvolvimento de software.
+```text
+╔══════════════════════════════════════════════════════════════╗
+║                    ARTIFICIAL INTELLIGENCE                   ║
+║                         CORE ONLINE                          ║
+╠══════════════════════════════════════════════════════════════╣
+║  USER       :: Mateus Vinícius                              ║
+║  ROLE       :: Developer / Programmer                        ║
+║  LOCATION   :: Brazil 🇧🇷                                    ║
+║  STATUS     :: Learning • Building • Evolving                ║
+║  FOCUS      :: Software • Full Stack • Cybersecurity          ║
+║  MODE       :: ████████████████████████████ 100%             ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
-Tenho conhecimentos introdutórios em **HTML e CSS** e venho desenvolvendo minha prática por meio de exercícios e projetos pessoais. Também utilizo Git e GitHub para organizar e acompanhar meus estudos.
+# 👨‍💻 About Me
 
-Tenho interesse em **desenvolvimento backend, bancos de dados, automação e segurança da informação**. Meu objetivo é evoluir com fundamentos sólidos, prática constante e projetos que eu consiga compreender, explicar e manter.
+> **"Code is not just written. It is engineered."**
 
-## Conhecimentos e estudos
+I'm **Mateus Vinícius**, a beginner developer passionate about technology, programming and building digital solutions.
 
-- **Conhecimentos introdutórios:** HTML5 e CSS3.
-- **Ferramentas:** Git, GitHub e Visual Studio Code.
-- **Em desenvolvimento:** lógica de programação e fundamentos de desenvolvimento de software.
-- **Interesses de estudo:** JavaScript, backend, bancos de dados, automação e segurança da informação.
+I'm currently focused on building a strong foundation in web development while exploring different areas of technology and gradually expanding my knowledge.
 
-### Formação complementar
+My current learning journey is focused on becoming a **Full Stack Developer**, with **Cybersecurity** as one of my main long-term goals.
 
-- HTML e CSS — 40 horas.
-- Fundamentos de Tecnologia da Informação — 7 horas.
+### 🧠 Areas of Interest
+
+* 🔐 Cybersecurity
+* 💻 Software Development
+* 🌐 Full Stack Development
+* 🗄️ Databases
+* 🤖 Artificial Intelligence
+* ⚙️ Automation
+
+```bash
+$ whoami
+
+Mateus Vinícius
+
+├── Current Focus
+│   ├── HTML
+│   └── CSS
+│
+├── Next Step
+│   └── JavaScript
+│
+├── Future Goal
+│   └── Cybersecurity
+│
+├── Current Mission
+│   └── Become a Full Stack Developer
+│
+└── System Status : LEARNING...
+```
 
 ---
 
-## Projetos
+# ⚡ Tech Stack
 
-### [Snowball — Gestão de carteira de FIIs e simulador](https://github.com/MateusVdev/Snowball)
+<div align="center">
 
-Projeto pessoal para acompanhar operações de Fundos Imobiliários, registrar proventos e simular o reinvestimento de dividendos.
+### `CURRENT KNOWLEDGE`
 
-- O repositório contém módulos de carteira, operações, simulação, integrações, documentação e testes.
-- **Tecnologias presentes no projeto:** Next.js, React, TypeScript, PostgreSQL, Prisma e Tailwind CSS.
-- **Transparência:** este projeto foi desenvolvido com apoio significativo de ferramentas de IA. Estou estudando sua estrutura e aprofundando minha compreensão do código. As tecnologias listadas representam a stack do repositório, não uma declaração de domínio profissional independente.
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML and CSS"/>
 
-### [Página sobre a história do mascote Android](https://github.com/MateusVdev/Projeto-android)
+<br><br>
 
-Página estática desenvolvida como exercício prático de HTML e CSS, com organização de conteúdo, estilização, imagens e incorporação de vídeo.
+### `TOOLS & ENVIRONMENT`
 
-### [Exercícios de HTML e CSS](https://github.com/MateusVdev/Html-Css)
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows,vercel&theme=dark" alt="Tools and Environment"/>
 
-Repositório de exercícios e desafios utilizados para praticar os fundamentos de HTML e CSS.
+</div>
 
 ---
 
-## O que estou buscando
+# 🛠️ Tools I Use
 
-Construir experiência prática, fortalecer minha lógica de programação e participar de projetos nos quais eu possa aprender, colaborar e evoluir tecnicamente.
+<div align="center">
 
-Gosto de documentar o que estudo e melhorar meus projetos conforme aprendo. Os repositórios refletem meu processo de formação, incluindo experimentação e uso responsável de ferramentas de apoio.
+<table>
+<tr>
+
+<td align="center" width="140">
+<img src="https://skillicons.dev/icons?i=git&theme=dark" width="45" alt="Git"/>
+<br><br>
+<b>Git</b>
+</td>
+
+<td align="center" width="140">
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="45" alt="GitHub"/>
+<br><br>
+<b>GitHub</b>
+</td>
+
+<td align="center" width="140">
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="45" alt="VS Code"/>
+<br><br>
+<b>VS Code</b>
+</td>
+
+<td align="center" width="140">
+<img src="https://skillicons.dev/icons?i=windows&theme=dark" width="45" alt="Windows"/>
+<br><br>
+<b>Windows</b>
+</td>
+
+<td align="center" width="140">
+<img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="45" alt="Vercel"/>
+<br><br>
+<b>Vercel</b>
+</td>
+
+</tr>
+</table>
+
+</div>
+
+---
+
+# 🚀 Projects
+
+### 💰 [Snowball — FII Portfolio Manager & Dividend Reinvestment Simulator](https://github.com/MateusVdev/Snowball)
+
+A personal project for tracking Real Estate Investment Funds (FIIs), recording transactions and dividends, and simulating dividend reinvestment.
+
+**Project stack:** Next.js, React, TypeScript, PostgreSQL, Prisma and Tailwind CSS.
+
+<sub>Developed with significant assistance from AI tools. The repository demonstrates the project's structure and implementation, while I continue studying the code and strengthening my understanding of the technologies.</sub>
+
+### 🤖 [Android Mascot Website](https://github.com/MateusVdev/Projeto-android)
+
+A static website built as an HTML and CSS practice project, featuring structured content, styling, responsive images and an embedded video.
+
+### 🌐 [HTML & CSS Exercises](https://github.com/MateusVdev/Html-Css)
+
+A collection of exercises and challenges created to practice HTML and CSS fundamentals.
+
+---
+
+# 🧠 Current Objectives
+
+```bash
+┌──[SYSTEM]──[OBJECTIVES]
+│
+├── [✓] Learn HTML
+├── [✓] Learn CSS
+├── [→] Study JavaScript
+├── [ ] Improve programming logic
+├── [ ] Build larger real-world applications
+├── [ ] Deepen knowledge in Databases
+├── [ ] Study Cybersecurity
+├── [ ] Explore Artificial Intelligence
+├── [ ] Learn Automation
+└── [∞] Never stop learning
+│
+└── STATUS: DEVELOPMENT IN PROGRESS...
+```
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=MateusVdev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&title_color=00e5ff&icon_color=00e5ff" alt="GitHub Stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusVdev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=00e5ff" alt="Top Languages"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=MateusVdev&theme=tokyonight&hide_border=true&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+# 🐍 Contribution Matrix
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MateusVdev/MateusVdev/gh-pages/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+# 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/MateusVdev">
+<img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=00e5ff" alt="GitHub"/>
+</a>
+
+<a href="https://www.linkedin.com/in/mateus-vinicius-626b3227b/">
+<img src="https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=00e5ff" alt="LinkedIn"/>
+</a>
+
+<a href="https://instagram.com/_m.vynicius/">
+<img src="https://img.shields.io/badge/Instagram-050505?style=for-the-badge&logo=instagram&logoColor=00e5ff" alt="Instagram"/>
+</a>
+
+<a href="mailto:mateusvinicius.dev@gmail.com">
+<img src="https://img.shields.io/badge/Email-050505?style=for-the-badge&logo=gmail&logoColor=00e5ff" alt="Email"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-<sub>Aprendendo com consistência. Construindo com responsabilidade.</sub>
+## `> SYSTEM.MESSAGE`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:07111f,100:050505&height=90&section=footer" alt="Rodapé decorativo"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=00E5FF&center=true&vCenter=true&width=650&lines=Thanks+for+accessing+my+profile.;Every+repository+is+another+step+forward.;Keep+building.+Keep+learning.+Keep+evolving." alt="System Message"/>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:07111f,100:050505&height=120&section=footer"/>
 
 </div>
